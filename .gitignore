@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# Survey answer keys must never be published (they reveal which method made each image).
+results/survey_stimuli/KEY_*.csv
